@@ -15,3 +15,4 @@
 /dev/socket/wifihal(/.*)?               u:object_r:vendor_wifihal_socket:s0
 /vendor/bin/loc_launcher                u:object_r:vendor_location_exec:s0
 /vendor/bin/lowi-server                 u:object_r:lowi_server_exec:s0
+/vendor/bin/cnss-daemon                 u:object_r:cnss-daemon_exec:s0
